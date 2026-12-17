@@ -10,6 +10,7 @@ Two professional tracks, one standard: systems, numbers, and work that holds up 
 | --- | --- | --- |
 | Irrigation profile & field scope — موقع الري | [Irrigation Portfolio](https://osama3lyi.github.io/irrigation-portfolio/) | [irrigation-portfolio](https://github.com/Osama3lyi/irrigation-portfolio) |
 | Irrigation network design tool — أداة تصميم شبكة الري | [Irrigation Network Tool](https://osama3lyi.github.io/irrigation-network-tool/) | [irrigation-network-tool](https://github.com/Osama3lyi/irrigation-network-tool) |
+| Engineering equations encyclopedia (135 equations) — موسوعة المعادلات الهندسية للري والمياه | [Engineering Equations Encyclopedia](https://osama3lyi.github.io/irrigation-engineering-equations/) | [irrigation-engineering-equations](https://github.com/Osama3lyi/irrigation-engineering-equations) |
 | Creative portfolio & campaign films — بورتفوليو الكرييتف | [Creative Portfolio](https://osama3lyi.github.io/creative-portfolio/) | [creative-portfolio](https://github.com/Osama3lyi/creative-portfolio) |
 | Creative CV — السيرة الذاتية | [CV](https://osama3lyi.github.io/creative-portfolio/cv.html) | [creative-portfolio](https://github.com/Osama3lyi/creative-portfolio) |
 | LinkedIn | [linkedin.com/in/osama3ly](https://www.linkedin.com/in/osama3ly) | — |
